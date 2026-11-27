@@ -1,0 +1,164 @@
+"scenario_id","scenario_label","record_type","estimate_date","event_date","window_start","window_end","forecast_lead","observation_use","reported_count","median","lower_50","upper_50","lower_95","upper_95","result_status","as_of_date","seed","n_sim"
+"reference","Reference scenario","nowcast","2026-08-29","2026-08-29",,,,"model-input observation",8,8,8,8,8,8,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-08-30","2026-08-30",,,,"model-input observation",7,7,7,7,7,7,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-08-31","2026-08-31",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-01","2026-09-01",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-02","2026-09-02",,,,"model-input observation",6,6,6,6,6,6,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-03","2026-09-03",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-04","2026-09-04",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-05","2026-09-05",,,,"model-input observation",7,7,7,7,7,7,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-06","2026-09-06",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-07","2026-09-07",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-08","2026-09-08",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-09","2026-09-09",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-10","2026-09-10",,,,"model-input observation",3,3,3,3,3,3,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-11","2026-09-11",,,,"model-input observation",6,6,6,6,6,6,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-12","2026-09-12",,,,"model-input observation",3,3,3,3,3,3,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-13","2026-09-13",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-14","2026-09-14",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-15","2026-09-15",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-16","2026-09-16",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-17","2026-09-17",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-18","2026-09-18",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-19","2026-09-19",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-20","2026-09-20",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-21","2026-09-21",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-22","2026-09-22",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-23","2026-09-23",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-24","2026-09-24",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-25","2026-09-25",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-26","2026-09-26",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-27","2026-09-27",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-28","2026-09-28",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-29","2026-09-29",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-09-30","2026-09-30",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-01","2026-10-01",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-02","2026-10-02",,,,"model-input observation",3,3,3,3,3,3,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-03","2026-10-03",,,,"model-input observation",3,3,3,3,3,3,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-04","2026-10-04",,,,"model-input observation",2,2,2,2,2,2,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-05","2026-10-05",,,,"model-input observation",3,3,3,3,3,3,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-06","2026-10-06",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-07","2026-10-07",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-08","2026-10-08",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-09","2026-10-09",,,,"model-input observation",7,7,7,7,7,7,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-10","2026-10-10",,,,"model-input observation",6,6,6,6,6,6,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-11","2026-10-11",,,,"model-input observation",6,6,6,6,6,6,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-12","2026-10-12",,,,"model-input observation",3,3,3,3,3,3,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-13","2026-10-13",,,,"model-input observation",1,1,1,1,1,1,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-14","2026-10-14",,,,"model-input observation",6,6,6,6,6,6,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-15","2026-10-15",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-16","2026-10-16",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-17","2026-10-17",,,,"model-input observation",4,4,4,4,4,4,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-18","2026-10-18",,,,"model-input observation",10,10,10,10,10,10,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-19","2026-10-19",,,,"model-input observation",8,8,8,8,8,8,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-20","2026-10-20",,,,"model-input observation",13,13,13,13,13,13,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-21","2026-10-21",,,,"model-input observation",14,14,14,14,14,14,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-22","2026-10-22",,,,"model-input observation",14,14,14,14,14,14,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-23","2026-10-23",,,,"model-input observation",22,22,22,22,22,22,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-24","2026-10-24",,,,"model-input observation",18,18,18,18,18,18,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-25","2026-10-25",,,,"model-input observation",16,16,16,16,16,16,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-26","2026-10-26",,,,"model-input observation",17,17,17,17,17,17,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-27","2026-10-27",,,,"model-input observation",17,17,17,17,17,17,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-28","2026-10-28",,,,"model-input observation",20,20,20,20,20,20,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-29","2026-10-29",,,,"model-input observation",20,20,20,20,20,20,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-30","2026-10-30",,,,"model-input observation",14,14,14,14,14,14,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-10-31","2026-10-31",,,,"model-input observation",16,16,16,16,16,16,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-01","2026-11-01",,,,"model-input observation",20,20,20,20,20,20,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-02","2026-11-02",,,,"model-input observation",24,24,24,24,24,24,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-03","2026-11-03",,,,"model-input observation",28,28,28,28,28,28,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-04","2026-11-04",,,,"model-input observation",33,33,33,33,33,33,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-05","2026-11-05",,,,"model-input observation",35,35,35,35,35,35,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-06","2026-11-06",,,,"model-input observation",26,26,26,26,26,26,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-07","2026-11-07",,,,"model-input observation",31,31,31,31,31,31,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-08","2026-11-08",,,,"model-input observation",26,26,26,26,26,26,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-09","2026-11-09",,,,"model-input observation",24,24,24,24,24,24,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-10","2026-11-10",,,,"model-input observation",22,22,22,22,22,22,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-11","2026-11-11",,,,"model-input observation",26,26,26,26,26,26,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-12","2026-11-12",,,,"model-input observation",16,16,16,16,16,16,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-13","2026-11-13",,,,"model-input observation",20,20,20,20,20,20,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-14","2026-11-14",,,,"model-input observation",16,16,16,16,16,16,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-15","2026-11-15",,,,"model-input observation",21,21,21,21,21,21,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-16","2026-11-16",,,,"model-input observation",16,16,16,16,16,16,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-17","2026-11-17",,,,"model-input observation",17,17,17,17,17,17,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-18","2026-11-18",,,,"model-input observation",12,12,12,12,12,12,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-19","2026-11-19",,,,"model-input observation",9,9,9,9,9,9,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-20","2026-11-20",,,,"model-input observation",10,10,10,10,10,10,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-21","2026-11-21",,,,"model-input observation",9,9,9,9,9,9,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-22","2026-11-22",,,,"model-input observation",5,5,5,5,5,5,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-23","2026-11-23",,,,"model-input observation",6,6,6,6,6,6,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-24","2026-11-24",,,,"model-input observation",6,7,6,8,6,10.4083333333333,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-25","2026-11-25",,,,"model-input observation",3,5,4,7,3,10,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","nowcast","2026-11-26","2026-11-26",,,,"model-input observation",0,4,2,6,1,10.4083333333333,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-22",,"2026-09-02","2026-09-22",,,,0.918796882542168,0.841886971179645,0.99737829422104,0.715091558893742,1.14391127777303,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-23",,"2026-09-03","2026-09-23",,,,0.887904742414877,0.832877316817425,0.987493205940014,0.703320440269451,1.2049965500717,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-24",,"2026-09-04","2026-09-24",,,,0.988298308426435,0.888410145922695,1.05229928291331,0.747488532791954,1.11237960849756,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-25",,"2026-09-05","2026-09-25",,,,0.951175937277644,0.881239651578363,1.01756800241312,0.676635302404334,1.19770237199913,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-26",,"2026-09-06","2026-09-26",,,,0.870154282320054,0.780588157103229,0.932652327571153,0.674952116439147,1.10363485484406,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-27",,"2026-09-07","2026-09-27",,,,0.925552333029255,0.849618282499925,0.974778803281247,0.670454030398417,1.22798065488831,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-28",,"2026-09-08","2026-09-28",,,,0.980144423249546,0.849013428317984,1.03540893340616,0.743356989769167,1.1838621589858,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-29",,"2026-09-09","2026-09-29",,,,1.03930392960423,0.909729535318101,1.14133264481601,0.704605478087065,1.38026853280155,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-09-30",,"2026-09-10","2026-09-30",,,,0.991768826033848,0.915975967639956,1.06265752915885,0.811132116745576,1.29660272864888,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-01",,"2026-09-11","2026-10-01",,,,0.979432840569036,0.878282238450186,1.03470125897915,0.742454450464447,1.26078034839565,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-02",,"2026-09-12","2026-10-02",,,,0.879895194318965,0.79998357763596,0.974230232332391,0.727879490412615,1.20046782439276,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-03",,"2026-09-13","2026-10-03",,,,0.950150599111537,0.854692516292905,1.03582167222287,0.662656777645817,1.20942545322923,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-04",,"2026-09-14","2026-10-04",,,,0.929568314333186,0.816545412458329,1.06047099968225,0.649376839488566,1.29501108773983,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-05",,"2026-09-15","2026-10-05",,,,0.928697188784658,0.845300756139622,1.03495993583803,0.684109380816184,1.24089316427147,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-06",,"2026-09-16","2026-10-06",,,,1.06204448935078,0.948708406792495,1.1881993164078,0.807580511352753,1.37041996363769,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-07",,"2026-09-17","2026-10-07",,,,1.04392272154511,0.966138954113317,1.20308664255286,0.792231334914551,1.41594169946988,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-08",,"2026-09-18","2026-10-08",,,,1.05690509123156,0.984207964856199,1.21165006419324,0.822557927685158,1.29218823300298,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-09",,"2026-09-19","2026-10-09",,,,1.14481133238865,1.00479031530546,1.31107438880459,0.853885664568606,1.41895194533173,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-10",,"2026-09-20","2026-10-10",,,,1.1150815516366,1.04973740194907,1.23972344496181,0.877184623293542,1.42616888313248,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-11",,"2026-09-21","2026-10-11",,,,1.10724700391846,1.01690163484037,1.18990281207406,0.775994333225166,1.29699777869337,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-12",,"2026-09-22","2026-10-12",,,,1.03985779147433,0.97554585964841,1.14114906882938,0.860217903999015,1.33827292996024,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-13",,"2026-09-23","2026-10-13",,,,0.98996649541516,0.888729703728146,1.05214377031678,0.719412350579256,1.22288679277695,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-14",,"2026-09-24","2026-10-14",,,,1.08372040221535,0.945844209127956,1.17655690720343,0.823643915058803,1.31580035983694,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-15",,"2026-09-25","2026-10-15",,,,1.04754789249898,0.999466303897301,1.1013199976871,0.705325223358916,1.25580230346434,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-16",,"2026-09-26","2026-10-16",,,,1.10532853625385,1.002716578863,1.18701306826668,0.798847535257392,1.3318725201539,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-17",,"2026-09-27","2026-10-17",,,,1.0749043446282,1.01592750581132,1.17495755488387,0.888258751373211,1.35321684780709,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-18",,"2026-09-28","2026-10-18",,,,1.13899822132917,1.03109105359473,1.23518688594716,0.88270095967043,1.35156164901597,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-19",,"2026-09-29","2026-10-19",,,,1.06607828627444,1.00116126493505,1.13728968925818,0.862718024242228,1.33270428014124,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-20",,"2026-09-30","2026-10-20",,,,1.15932162344285,1.08889959358535,1.22207520451266,0.884728181741377,1.36936777553315,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-21",,"2026-10-01","2026-10-21",,,,1.15167571068769,1.06112883495099,1.18997705784118,0.946748957106249,1.34719723601099,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-22",,"2026-10-02","2026-10-22",,,,1.14690023641733,1.08812837476012,1.24260273125872,1.0384846705425,1.35055993197024,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-23",,"2026-10-03","2026-10-23",,,,1.25013163113532,1.16209506804487,1.30650240729381,1.03576578063964,1.38007141576298,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-24",,"2026-10-04","2026-10-24",,,,1.18987310046641,1.12904222610187,1.26123030878778,1.00143530912377,1.35126269342509,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-25",,"2026-10-05","2026-10-25",,,,1.17530127774633,1.13342001787264,1.24531834472687,0.980998595986201,1.37731829197073,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-26",,"2026-10-06","2026-10-26",,,,1.1649047633293,1.11193955066746,1.2243498817998,0.953051877751048,1.35569255599151,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-27",,"2026-10-07","2026-10-27",,,,1.10315622609582,1.057761099506,1.1546411110282,0.966623230492126,1.27804782890482,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-28",,"2026-10-08","2026-10-28",,,,1.13351289654196,1.09325403850624,1.18988651390263,1.01725911785871,1.2935971271516,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-29",,"2026-10-09","2026-10-29",,,,1.12586559813658,1.08249481393975,1.19713688580127,0.988955970614329,1.29309878465295,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-30",,"2026-10-10","2026-10-30",,,,1.07695457061737,1.02523668718052,1.1191509019821,0.934313289949344,1.22716328653678,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-10-31",,"2026-10-11","2026-10-31",,,,1.08278402333014,1.04045160179459,1.12204822526929,0.932434098120366,1.23241970501481,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-01",,"2026-10-12","2026-11-01",,,,1.10545074460639,1.06821177154968,1.1338503292635,1.0031231158081,1.25901926413989,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-02",,"2026-10-13","2026-11-02",,,,1.12980979499391,1.09413454542698,1.1910418750596,0.98986368992742,1.2694209260925,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-03",,"2026-10-14","2026-11-03",,,,1.12976457287058,1.08952334818052,1.18043827614995,1.01533210357355,1.36184492312662,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-04",,"2026-10-15","2026-11-04",,,,1.14006822474291,1.1155299407367,1.17421743103173,1.03004741788572,1.24328250101711,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-05",,"2026-10-16","2026-11-05",,,,1.16293259231754,1.11488700982814,1.19838234904947,1.04772589928318,1.26837919515625,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-06",,"2026-10-17","2026-11-06",,,,1.10985757710124,1.07704043340179,1.14854542069487,1.00425706838257,1.23721993445238,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-07",,"2026-10-18","2026-11-07",,,,1.11561873142861,1.07941189692041,1.15294519859795,1.00436003898954,1.22728258305959,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-08",,"2026-10-19","2026-11-08",,,,1.0908271921571,1.06609654108261,1.11371570480141,0.992587302398428,1.18620050650507,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-09",,"2026-10-20","2026-11-09",,,,1.07504751998785,1.03642129081611,1.10798216233014,0.94410493773882,1.17802695753636,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-10",,"2026-10-21","2026-11-10",,,,1.0544810606974,1.02218054987274,1.08730530843089,0.968652132283172,1.13551987508059,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-11",,"2026-10-22","2026-11-11",,,,1.05767886947986,1.02516497355114,1.10071274016603,0.959318745250247,1.17555453207199,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-12",,"2026-10-23","2026-11-12",,,,1.01709725164087,0.997190456515228,1.05210993372859,0.931168971471601,1.13755667815616,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-13",,"2026-10-24","2026-11-13",,,,1.0085261339431,0.980974273898993,1.02596158060446,0.932143464890897,1.09211457063095,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-14",,"2026-10-25","2026-11-14",,,,0.982000302630634,0.957024123085581,1.00483343929978,0.891629777924579,1.07005845651841,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-15",,"2026-10-26","2026-11-15",,,,1.00175515641003,0.974812980210698,1.0484564498247,0.909019460186055,1.10635394650911,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-16",,"2026-10-27","2026-11-16",,,,1.00597438875226,0.976862178318661,1.03934382272561,0.911413503219668,1.13264333159038,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-17",,"2026-10-28","2026-11-17",,,,1.01773858632634,0.970007735693465,1.04494250770432,0.9126249975178,1.10617473945002,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-18",,"2026-10-29","2026-11-18",,,,0.982153432305185,0.957717450182306,1.00295695582526,0.891889052617197,1.06777983025373,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-19",,"2026-10-30","2026-11-19",,,,0.968290981619927,0.934866609613709,0.993003876742139,0.878912792138951,1.06230124648219,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-20",,"2026-10-31","2026-11-20",,,,0.976080988823119,0.945992306410304,1.00509294889595,0.892205324113974,1.06438474460013,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-21",,"2026-11-01","2026-11-21",,,,0.992716020150409,0.948953094599763,1.02987674831098,0.897574285416799,1.07201736240978,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-22",,"2026-11-02","2026-11-22",,,,0.963058933527932,0.923273047553482,0.982248368148752,0.853882285675645,1.04905533462313,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-23",,"2026-11-03","2026-11-23",,,,0.943131885553449,0.911665264309804,0.975061809738276,0.838424410938082,1.02787240932092,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-24",,"2026-11-04","2026-11-24",,,,0.935444077918901,0.891052525697321,0.961301407679456,0.837166710761995,1.03907217879479,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-25",,"2026-11-05","2026-11-25",,,,0.903428343574321,0.871528212984532,0.926958841652804,0.789294458012411,0.996340551398879,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","renewal_multiplier","2026-11-26",,"2026-11-06","2026-11-26",,,,0.858559350975476,0.827086980519212,0.905200535180715,0.786815301345955,0.976914084811593,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-11-27","2026-11-27",,,1,"forecast horizon",,4,3,5,1,10.6333333333333,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-11-28","2026-11-28",,,2,"forecast horizon",,4,3,6,1,9.81666666666666,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-11-29","2026-11-29",,,3,"forecast horizon",,3,1,5.08333333333334,0,11,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-11-30","2026-11-30",,,4,"forecast horizon",,4,3,6,0.591666666666667,11.8166666666667,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-12-01","2026-12-01",,,5,"forecast horizon",,3,1,5.08333333333334,0,11.225,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-12-02","2026-12-02",,,6,"forecast horizon",,3,2,5,0,9,"estimated","2026-11-26",2026,50
+"reference","Reference scenario","forecast","2026-12-03","2026-12-03",,,7,"forecast horizon",,3,1,6,0,12.4083333333333,"estimated","2026-11-26",2026,50

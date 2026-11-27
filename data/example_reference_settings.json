@@ -1,0 +1,1720 @@
+{
+  "schema_version": "renewal-explorer.t5.v2",
+  "scenario_id": "reference",
+  "scenario_label": "Reference scenario",
+  "applied_settings": {
+    "seed": 2026,
+    "n_sim": 50,
+    "anchor_days": 14,
+    "window_days": 21,
+    "horizon": 7,
+    "completion_prior_mean": 8,
+    "completion_prior_weight": 1,
+    "multiplier_prior_mean": 1,
+    "multiplier_prior_sd": 1,
+    "background_rate": 0,
+    "quadrature_grid_size": 256,
+    "scenario": "renewal",
+    "scenario_id": "reference",
+    "scenario_label": "Reference scenario"
+  },
+  "analysis_date": "2026-11-26",
+  "as_of_date": "2026-11-26",
+  "reproducibility": {
+    "seed": 2026,
+    "n_sim": 50
+  },
+  "assumptions": {
+    "reporting_delay": [
+      {
+        "reporting_lag": 0,
+        "probability": 0.35,
+        "completeness": 0.35
+      },
+      {
+        "reporting_lag": 1,
+        "probability": 0.25,
+        "completeness": 0.6
+      },
+      {
+        "reporting_lag": 2,
+        "probability": 0.2,
+        "completeness": 0.8
+      },
+      {
+        "reporting_lag": 3,
+        "probability": 0.2,
+        "completeness": 1
+      }
+    ],
+    "renewal_interval": [
+      {
+        "renewal_lag": 1,
+        "probability": 0.55
+      },
+      {
+        "renewal_lag": 2,
+        "probability": 0.25
+      },
+      {
+        "renewal_lag": 3,
+        "probability": 0.15
+      },
+      {
+        "renewal_lag": 4,
+        "probability": 0.05
+      }
+    ],
+    "completion_prior": {
+      "mean": 8,
+      "weight": 1
+    },
+    "multiplier_prior": {
+      "mean": 1,
+      "sd": 1
+    },
+    "background_rate": 0,
+    "anchor_days": 14,
+    "window_days": 21,
+    "horizon": 7
+  },
+  "observations": {
+    "all_imported": [
+      {
+        "event_date": "2026-08-29",
+        "reported_count": 8,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-08-30",
+        "reported_count": 7,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-08-31",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-01",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-02",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-03",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-04",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-05",
+        "reported_count": 7,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-06",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-07",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-08",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-09",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-10",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-11",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-12",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-13",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-14",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-15",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-16",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-17",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-18",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-19",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-20",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-21",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-22",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-23",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-24",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-25",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-26",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-27",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-28",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-29",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-30",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-01",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-02",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-03",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-04",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-05",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-06",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-07",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-08",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-09",
+        "reported_count": 7,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-10",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-11",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-12",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-13",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-14",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-15",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-16",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-17",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-18",
+        "reported_count": 10,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-19",
+        "reported_count": 8,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-20",
+        "reported_count": 13,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-21",
+        "reported_count": 14,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-22",
+        "reported_count": 14,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-23",
+        "reported_count": 22,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-24",
+        "reported_count": 18,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-25",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-26",
+        "reported_count": 17,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-27",
+        "reported_count": 17,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-28",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-29",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-30",
+        "reported_count": 14,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-31",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-01",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-02",
+        "reported_count": 24,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-03",
+        "reported_count": 28,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-04",
+        "reported_count": 33,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-05",
+        "reported_count": 35,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-06",
+        "reported_count": 26,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-07",
+        "reported_count": 31,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-08",
+        "reported_count": 26,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-09",
+        "reported_count": 24,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-10",
+        "reported_count": 22,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-11",
+        "reported_count": 26,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-12",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-13",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-14",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-15",
+        "reported_count": 21,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-16",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-17",
+        "reported_count": 17,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-18",
+        "reported_count": 12,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-19",
+        "reported_count": 9,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-20",
+        "reported_count": 10,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-21",
+        "reported_count": 9,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-22",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-23",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-24",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-25",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-26",
+        "reported_count": 0,
+        "observation_use": "model-input observation"
+      }
+    ],
+    "model_input": [
+      {
+        "event_date": "2026-08-29",
+        "reported_count": 8,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-08-30",
+        "reported_count": 7,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-08-31",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-01",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-02",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-03",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-04",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-05",
+        "reported_count": 7,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-06",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-07",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-08",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-09",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-10",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-11",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-12",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-13",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-14",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-15",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-16",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-17",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-18",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-19",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-20",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-21",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-22",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-23",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-24",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-25",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-26",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-27",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-28",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-29",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-09-30",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-01",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-02",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-03",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-04",
+        "reported_count": 2,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-05",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-06",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-07",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-08",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-09",
+        "reported_count": 7,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-10",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-11",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-12",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-13",
+        "reported_count": 1,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-14",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-15",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-16",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-17",
+        "reported_count": 4,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-18",
+        "reported_count": 10,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-19",
+        "reported_count": 8,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-20",
+        "reported_count": 13,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-21",
+        "reported_count": 14,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-22",
+        "reported_count": 14,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-23",
+        "reported_count": 22,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-24",
+        "reported_count": 18,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-25",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-26",
+        "reported_count": 17,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-27",
+        "reported_count": 17,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-28",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-29",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-30",
+        "reported_count": 14,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-10-31",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-01",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-02",
+        "reported_count": 24,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-03",
+        "reported_count": 28,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-04",
+        "reported_count": 33,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-05",
+        "reported_count": 35,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-06",
+        "reported_count": 26,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-07",
+        "reported_count": 31,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-08",
+        "reported_count": 26,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-09",
+        "reported_count": 24,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-10",
+        "reported_count": 22,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-11",
+        "reported_count": 26,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-12",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-13",
+        "reported_count": 20,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-14",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-15",
+        "reported_count": 21,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-16",
+        "reported_count": 16,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-17",
+        "reported_count": 17,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-18",
+        "reported_count": 12,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-19",
+        "reported_count": 9,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-20",
+        "reported_count": 10,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-21",
+        "reported_count": 9,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-22",
+        "reported_count": 5,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-23",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-24",
+        "reported_count": 6,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-25",
+        "reported_count": 3,
+        "observation_use": "model-input observation"
+      },
+      {
+        "event_date": "2026-11-26",
+        "reported_count": 0,
+        "observation_use": "model-input observation"
+      }
+    ],
+    "post_as_of_comparison": []
+  },
+  "diagnostics": {
+    "rolling_status": [
+      {
+        "window_end": "2026-09-22",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-23",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-24",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-25",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-26",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-27",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-28",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-29",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-09-30",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-01",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-02",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-03",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-04",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-05",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-06",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-07",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-08",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-09",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-10",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-11",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-12",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-13",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-14",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-15",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-16",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-17",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-18",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-19",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-20",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-21",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-22",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-23",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-24",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-25",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-26",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-27",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-28",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-29",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-30",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-10-31",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-01",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-02",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-03",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-04",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-05",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-06",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-07",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-08",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-09",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-10",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-11",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-12",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-13",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-14",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-15",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-16",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-17",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-18",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-19",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-20",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-21",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-22",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-23",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-24",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-25",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      },
+      {
+        "window_end": "2026-11-26",
+        "n_trajectories": 50,
+        "n_incompatible": 0,
+        "fraction_incompatible": 0,
+        "n_prior_only": 0,
+        "fraction_prior_only": 0,
+        "n_numerical_failure": 0,
+        "fraction_numerical_failure": 0,
+        "summary_withheld": false
+      }
+    ],
+    "forecast_status": ["estimated", "estimated", "estimated", "estimated", "estimated", "estimated", "estimated"],
+    "forecast_withheld": false
+  }
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use Renewal Explorer, please cite this software."
+title: "Renewal Explorer"
+version: "0.1.0"
+date-released: 2026-11-27
+authors:
+  - family-names: Humphreys
+    given-names: John
+license: MIT
+repository-code: "https://github.com/geoepi/renewal-explorer"
+abstract: >-
+  An interactive, educational application for exploring univariate stochastic
+  event-count time series with renewal-equation models.

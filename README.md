@@ -2,6 +2,8 @@
 
 An interactive, educational application for exploring univariate stochastic event-count time series with renewal-equation models.
 
+**Hosted application:** [Open Renewal Explorer on Posit Connect Cloud](https://geoepi-renewal-explorer.share.connect.posit.cloud/)
+
 ## Objective
 
 Help researchers explore how event-generation intervals, reporting delays, and temporal dynamics affect estimates of recent event counts and short-horizon probabilistic forecasts. The app is also intended as a teaching aid with synthetic demonstration datasets.
@@ -20,7 +22,14 @@ The initial model uses a Poisson renewal process for event counts, binomial repo
 
 Pure renewal is the default. Users can optionally supply a fixed background event rate to explore events arising independently of past events and reinitiation after quiet periods. An editable Gamma prior is shared across the rolling multiplier windows.
 
-Local R Shiny is the required v0.1 delivery. A public Shinylive/webR deployment on GitHub Pages is conditional on separate qualification.
+Posit Connect Cloud is the primary hosted deployment for v0.1. The hosted
+application was deployed from public baseline commit
+`60fbe3d323e95a32987afa7a5bbb1372d71fd12a` on 2026-11-27, and the human
+operator inspected its initial appearance and functionality. Formal hosted
+qualification remains outstanding; see [hosting and qualification](docs/hosting.md).
+Local R Shiny remains an alternative for private data, local inspection, and
+reproducibility. A Shinylive/webR deployment on GitHub Pages remains outside
+the current release.
 
 This release preserves the exploratory and educational scope
 and the `QUALIFIED_WITH_LIMITATIONS` local disposition. It is not an
@@ -44,7 +53,7 @@ The app validates the file before loading it. Choose the CSV, declare its analys
 
 ## Run locally
 
-From the repository root in PowerShell, with R 4.5.0 and the `shiny` package available:
+From the repository root in PowerShell, with R 4.5.0 and the `shiny` and `jsonlite` packages available:
 
 ```powershell
 & 'C:\Program Files\R\R-4.5.0\bin\Rscript.exe' -e "shiny::runApp('app.R', launch.browser = TRUE)"
@@ -52,7 +61,10 @@ From the repository root in PowerShell, with R 4.5.0 and the `shiny` package ava
 
 The app opens in a local browser. Select the synthetic demonstration or **User CSV**, validate and load a CSV when applicable, then use **Run analysis** after changing the windows, assumptions, simulation size, seed, or background rate. Stop the local server with `Ctrl+C` in the PowerShell window.
 
-The hosted application would process uploaded CSV data remotely; do not upload confidential or otherwise sensitive data. Use local execution when data must remain on the workstation. See [CONTRIBUTING.md](CONTRIBUTING.md) for maintenance and verification guidance.
+The hosted application processes uploaded CSV data remotely; do not upload
+confidential or otherwise sensitive data. Use local execution when data must
+remain on the workstation. See [CONTRIBUTING.md](CONTRIBUTING.md) for
+maintenance and verification guidance.
 
 ## Citation
 
